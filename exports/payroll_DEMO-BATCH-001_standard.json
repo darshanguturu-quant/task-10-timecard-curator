@@ -1,0 +1,1004 @@
+{
+  "batch_id": "DEMO-BATCH-001",
+  "total_timecards": 3,
+  "timecards": [
+    {
+      "timecard_id": "TC-EMP-001-2026-10-05",
+      "employee_id": "EMP-001",
+      "period_start": "2026-10-05",
+      "period_end": "2026-10-11",
+      "status": "APPROVED",
+      "days": {
+        "2026-10-05": {
+          "date": "2026-10-05",
+          "punches": [
+            {
+              "punch_id": "P-101",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-05T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-102",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-05T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-103",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-05T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-104",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-05T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-06": {
+          "date": "2026-10-06",
+          "punches": [
+            {
+              "punch_id": "P-105",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-06T08:30:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-106",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-06T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-107",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-06T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-108",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-06T19:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": "Emergency server migration with DevOps team",
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 2.5,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 10.5,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-07": {
+          "date": "2026-10-07",
+          "punches": [
+            {
+              "punch_id": "P-109",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-07T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-110",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-07T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-111",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-07T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-112",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-07T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-08": {
+          "date": "2026-10-08",
+          "punches": [
+            {
+              "punch_id": "P-113",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-08T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-114",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-08T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-115",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-08T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-116",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-08T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-09": {
+          "date": "2026-10-09",
+          "punches": [
+            {
+              "punch_id": "P-117",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-09T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-118",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-09T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-119",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-09T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-120",
+              "employee_id": "EMP-001",
+              "timestamp": "2026-10-09T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-10": {
+          "date": "2026-10-10",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 0.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-11": {
+          "date": "2026-10-11",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 0.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        }
+      },
+      "total_regular_hours": 40.0,
+      "total_overtime_hours": 2.5,
+      "total_doubletime_hours": 0.0,
+      "total_holiday_hours": 0.0,
+      "total_pto_hours": 0.0,
+      "gross_total_hours": 42.5,
+      "is_approved": true,
+      "approved_by": "PAYROLL-LEAD",
+      "approval_timestamp": "2026-10-16T17:56:49.348898+00:00",
+      "approval_token": "a5904c5448800c51",
+      "exported_at": null,
+      "employee": {
+        "employee_id": "EMP-001",
+        "first_name": "Alice",
+        "last_name": "Chen",
+        "email": "alice.chen@example.com",
+        "department": "Engineering",
+        "manager_id": "MGR-001",
+        "manager_email": "sarah.lead@example.com",
+        "hourly_rate": 45.0,
+        "is_exempt": false,
+        "schedule": {
+          "schedule_id": "SCHED-STD-M-F",
+          "name": "Standard 9-5",
+          "work_days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_time": "09:00",
+          "end_time": "17:30",
+          "expected_daily_hours": 8.0,
+          "unpaid_break_minutes": 30.0
+        }
+      }
+    },
+    {
+      "timecard_id": "TC-EMP-002-2026-10-05",
+      "employee_id": "EMP-002",
+      "period_start": "2026-10-05",
+      "period_end": "2026-10-11",
+      "status": "APPROVED",
+      "days": {
+        "2026-10-05": {
+          "date": "2026-10-05",
+          "punches": [
+            {
+              "punch_id": "P-201",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-05T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-202",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-05T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-203",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-05T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-204",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-05T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-06": {
+          "date": "2026-10-06",
+          "punches": [
+            {
+              "punch_id": "P-205",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-06T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": "Forgot badge, checked in via kiosk",
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-206",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-06T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-207",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-06T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-ADJ-5c6d48",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-06T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": "Auto-inserted via accepted fix: Applied scheduled shift end time '17:30:00'.",
+              "source": "LLM_ADJUSTED",
+              "is_modified": true,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": [
+            {
+              "exception_id": "EX-TC-EMP-002-2026-10-05-2026-10-06-AMBIGUOUS_NOTE-P-205",
+              "timecard_id": "TC-EMP-002-2026-10-05",
+              "employee_id": "EMP-002",
+              "date": "2026-10-06",
+              "code": "AMBIGUOUS_NOTE",
+              "severity": "MEDIUM",
+              "message": "Ambiguous note on CLOCK_IN: 'Forgot badge, checked in via kiosk'",
+              "punch_id": "P-205",
+              "candidate_fix": null,
+              "is_resolved": false,
+              "resolution_action": null,
+              "resolution_notes": null,
+              "resolved_by": null,
+              "resolved_at": null
+            }
+          ]
+        },
+        "2026-10-07": {
+          "date": "2026-10-07",
+          "punches": [
+            {
+              "punch_id": "P-208",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-07T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-209",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-07T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-210",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-07T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-211",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-07T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-08": {
+          "date": "2026-10-08",
+          "punches": [
+            {
+              "punch_id": "P-212",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-08T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": "Badge reader died at 8:45 AM, worked until 5:15 PM fixing database indices",
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-213",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-08T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-214",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-08T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-215",
+              "employee_id": "EMP-002",
+              "timestamp": "2026-10-08T17:15:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 7.75,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 7.75,
+          "is_seventh_day": false,
+          "exceptions": [
+            {
+              "exception_id": "EX-TC-EMP-002-2026-10-05-2026-10-08-AMBIGUOUS_NOTE-P-212",
+              "timecard_id": "TC-EMP-002-2026-10-05",
+              "employee_id": "EMP-002",
+              "date": "2026-10-08",
+              "code": "AMBIGUOUS_NOTE",
+              "severity": "MEDIUM",
+              "message": "Ambiguous note on CLOCK_IN: 'Badge reader died at 8:45 AM, worked until 5:15 PM fixing database indices'",
+              "punch_id": "P-212",
+              "candidate_fix": null,
+              "is_resolved": false,
+              "resolution_action": null,
+              "resolution_notes": null,
+              "resolved_by": null,
+              "resolved_at": null
+            }
+          ]
+        },
+        "2026-10-09": {
+          "date": "2026-10-09",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 8.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-10": {
+          "date": "2026-10-10",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 0.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-11": {
+          "date": "2026-10-11",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 0.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        }
+      },
+      "total_regular_hours": 31.75,
+      "total_overtime_hours": 0.0,
+      "total_doubletime_hours": 0.0,
+      "total_holiday_hours": 0.0,
+      "total_pto_hours": 8.0,
+      "gross_total_hours": 39.75,
+      "is_approved": true,
+      "approved_by": "PAYROLL-LEAD",
+      "approval_timestamp": "2026-10-16T17:56:49.371889+00:00",
+      "approval_token": "d2ff91dfec3d3e0f",
+      "exported_at": null,
+      "employee": {
+        "employee_id": "EMP-002",
+        "first_name": "Bob",
+        "last_name": "Martinez",
+        "email": "bob.martinez@example.com",
+        "department": "Customer Support",
+        "manager_id": "MGR-002",
+        "manager_email": "david.supportlead@example.com",
+        "hourly_rate": 28.5,
+        "is_exempt": false,
+        "schedule": {
+          "schedule_id": "SCHED-STD-M-F",
+          "name": "Standard 9-5",
+          "work_days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_time": "09:00",
+          "end_time": "17:30",
+          "expected_daily_hours": 8.0,
+          "unpaid_break_minutes": 30.0
+        }
+      }
+    },
+    {
+      "timecard_id": "TC-EMP-003-2026-10-05",
+      "employee_id": "EMP-003",
+      "period_start": "2026-10-05",
+      "period_end": "2026-10-11",
+      "status": "APPROVED",
+      "days": {
+        "2026-10-05": {
+          "date": "2026-10-05",
+          "punches": [
+            {
+              "punch_id": "P-301",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-05T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-302",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-05T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-303",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-05T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-304",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-05T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-06": {
+          "date": "2026-10-06",
+          "punches": [
+            {
+              "punch_id": "P-305",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-06T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-306",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-06T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-307",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-06T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-308",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-06T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-07": {
+          "date": "2026-10-07",
+          "punches": [
+            {
+              "punch_id": "P-309",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-07T07:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-310",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-07T12:00:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-311",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-07T12:30:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-312",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-07T20:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": "Special quarterly inventory and maintenance shift",
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 4.0,
+          "doubletime_hours": 1.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 13.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-08": {
+          "date": "2026-10-08",
+          "punches": [
+            {
+              "punch_id": "P-313",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-08T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-314",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-08T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-315",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-08T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-316",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-08T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-09": {
+          "date": "2026-10-09",
+          "punches": [
+            {
+              "punch_id": "P-317",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-09T09:00:00",
+              "punch_type": "CLOCK_IN",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-318",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-09T12:30:00",
+              "punch_type": "BREAK_START",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-319",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-09T13:00:00",
+              "punch_type": "BREAK_END",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            },
+            {
+              "punch_id": "P-320",
+              "employee_id": "EMP-003",
+              "timestamp": "2026-10-09T17:30:00",
+              "punch_type": "CLOCK_OUT",
+              "notes": null,
+              "source": "WEB",
+              "is_modified": false,
+              "original_timestamp": null
+            }
+          ],
+          "regular_hours": 8.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 8.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-10": {
+          "date": "2026-10-10",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 0.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        },
+        "2026-10-11": {
+          "date": "2026-10-11",
+          "punches": [],
+          "regular_hours": 0.0,
+          "overtime_hours": 0.0,
+          "doubletime_hours": 0.0,
+          "holiday_hours": 0.0,
+          "pto_hours": 0.0,
+          "total_hours": 0.0,
+          "is_seventh_day": false,
+          "exceptions": []
+        }
+      },
+      "total_regular_hours": 40.0,
+      "total_overtime_hours": 4.0,
+      "total_doubletime_hours": 1.0,
+      "total_holiday_hours": 0.0,
+      "total_pto_hours": 0.0,
+      "gross_total_hours": 45.0,
+      "is_approved": true,
+      "approved_by": "PAYROLL-LEAD",
+      "approval_timestamp": "2026-10-16T17:56:49.394427+00:00",
+      "approval_token": "8938cab735348352",
+      "exported_at": null,
+      "employee": {
+        "employee_id": "EMP-003",
+        "first_name": "Charlie",
+        "last_name": "Patel",
+        "email": "charlie.patel@example.com",
+        "department": "Operations",
+        "manager_id": "MGR-001",
+        "manager_email": "sarah.lead@example.com",
+        "hourly_rate": 35.0,
+        "is_exempt": false,
+        "schedule": {
+          "schedule_id": "SCHED-STD-M-F",
+          "name": "Standard 9-5",
+          "work_days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start_time": "09:00",
+          "end_time": "17:30",
+          "expected_daily_hours": 8.0,
+          "unpaid_break_minutes": 30.0
+        }
+      }
+    }
+  ]
+}

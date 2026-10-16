@@ -1,0 +1,11 @@
+[
+  {
+    "leave_id": "LV-001",
+    "employee_id": "EMP-002",
+    "date": "2026-10-09",
+    "leave_type": "PTO",
+    "hours": "8.0",
+    "approved_by": "MGR-002",
+    "status": "APPROVED"
+  }
+]

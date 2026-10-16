@@ -1,0 +1,83 @@
+[
+  {
+    "employee_id": "EMP-001",
+    "punches": [
+      {"punch_id": "P-101", "timestamp": "2026-10-05T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-102", "timestamp": "2026-10-05T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-103", "timestamp": "2026-10-05T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-104", "timestamp": "2026-10-05T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-105", "timestamp": "2026-10-06T08:30:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-106", "timestamp": "2026-10-06T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-107", "timestamp": "2026-10-06T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-108", "timestamp": "2026-10-06T19:30:00", "punch_type": "CLOCK_OUT", "notes": "Emergency server migration with DevOps team"},
+
+      {"punch_id": "P-109", "timestamp": "2026-10-07T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-110", "timestamp": "2026-10-07T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-111", "timestamp": "2026-10-07T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-112", "timestamp": "2026-10-07T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-113", "timestamp": "2026-10-08T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-114", "timestamp": "2026-10-08T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-115", "timestamp": "2026-10-08T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-116", "timestamp": "2026-10-08T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-117", "timestamp": "2026-10-09T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-118", "timestamp": "2026-10-09T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-119", "timestamp": "2026-10-09T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-120", "timestamp": "2026-10-09T17:30:00", "punch_type": "CLOCK_OUT"}
+    ]
+  },
+  {
+    "employee_id": "EMP-002",
+    "punches": [
+      {"punch_id": "P-201", "timestamp": "2026-10-05T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-202", "timestamp": "2026-10-05T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-203", "timestamp": "2026-10-05T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-204", "timestamp": "2026-10-05T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-205", "timestamp": "2026-10-06T09:00:00", "punch_type": "CLOCK_IN", "notes": "Forgot badge, checked in via kiosk"},
+      {"punch_id": "P-206", "timestamp": "2026-10-06T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-207", "timestamp": "2026-10-06T13:00:00", "punch_type": "BREAK_END"},
+
+      {"punch_id": "P-208", "timestamp": "2026-10-07T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-209", "timestamp": "2026-10-07T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-210", "timestamp": "2026-10-07T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-211", "timestamp": "2026-10-07T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-212", "timestamp": "2026-10-08T09:00:00", "punch_type": "CLOCK_IN", "notes": "Badge reader died at 8:45 AM, worked until 5:15 PM fixing database indices"},
+      {"punch_id": "P-213", "timestamp": "2026-10-08T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-214", "timestamp": "2026-10-08T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-215", "timestamp": "2026-10-08T17:15:00", "punch_type": "CLOCK_OUT"}
+    ]
+  },
+  {
+    "employee_id": "EMP-003",
+    "punches": [
+      {"punch_id": "P-301", "timestamp": "2026-10-05T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-302", "timestamp": "2026-10-05T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-303", "timestamp": "2026-10-05T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-304", "timestamp": "2026-10-05T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-305", "timestamp": "2026-10-06T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-306", "timestamp": "2026-10-06T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-307", "timestamp": "2026-10-06T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-308", "timestamp": "2026-10-06T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-309", "timestamp": "2026-10-07T07:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-310", "timestamp": "2026-10-07T12:00:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-311", "timestamp": "2026-10-07T12:30:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-312", "timestamp": "2026-10-07T20:30:00", "punch_type": "CLOCK_OUT", "notes": "Special quarterly inventory and maintenance shift"},
+
+      {"punch_id": "P-313", "timestamp": "2026-10-08T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-314", "timestamp": "2026-10-08T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-315", "timestamp": "2026-10-08T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-316", "timestamp": "2026-10-08T17:30:00", "punch_type": "CLOCK_OUT"},
+
+      {"punch_id": "P-317", "timestamp": "2026-10-09T09:00:00", "punch_type": "CLOCK_IN"},
+      {"punch_id": "P-318", "timestamp": "2026-10-09T12:30:00", "punch_type": "BREAK_START"},
+      {"punch_id": "P-319", "timestamp": "2026-10-09T13:00:00", "punch_type": "BREAK_END"},
+      {"punch_id": "P-320", "timestamp": "2026-10-09T17:30:00", "punch_type": "CLOCK_OUT"}
+    ]
+  }
+]

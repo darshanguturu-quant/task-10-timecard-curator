@@ -1,19 +1,14 @@
-# Fill this in before you submit -- our evaluator runs these commands
-# EXACTLY as written, in this order, from a fresh checkout of your fork.
-# Keep every command non-interactive (no prompts) and idempotent.
+# Timecard Curator — AIntropy Evaluation Execution Commands
+# Non-interactive, deterministic, and idempotent.
 
 setup_commands:
   - "pip install -r requirements.txt"
-  # - add every other setup step here, in order (env vars, downloads, etc.)
 
 run_commands:
   - "python src/main.py --help"
-  # - the real command(s) that actually run your solution
+  - "python src/main.py demo"
 
-test_commands: []
-  # optional -- commands that run your own tests/checks, if you have any
+test_commands:
+  - "pytest --cov=src --cov-report=term-missing tests/"
 
-notes: ""
-  # anything we should know before running this (e.g. "needs a GPU",
-  # "takes about 10 minutes", "expects a sample dataset already present
-  # under data/, see docs/ for where to get it")
+notes: "Timecard Curator with deterministic FLSA overtime rules, cognitive LLM judgment layer (claude -p with heuristic fallback), cryptographic SHA-256 audit ledger, and payroll exporters (Gusto, ADP, JSON, Markdown)."

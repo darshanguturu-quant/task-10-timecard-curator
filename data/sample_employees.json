@@ -1,0 +1,62 @@
+[
+  {
+    "employee_id": "EMP-001",
+    "first_name": "Alice",
+    "last_name": "Chen",
+    "email": "alice.chen@example.com",
+    "department": "Engineering",
+    "manager_id": "MGR-001",
+    "manager_email": "sarah.lead@example.com",
+    "hourly_rate": "45.00",
+    "is_exempt": false,
+    "schedule": {
+      "schedule_id": "SCHED-STD-M-F",
+      "name": "Standard 9-5",
+      "work_days": [0, 1, 2, 3, 4],
+      "start_time": "09:00",
+      "end_time": "17:30",
+      "expected_daily_hours": "8.0",
+      "unpaid_break_minutes": "30.0"
+    }
+  },
+  {
+    "employee_id": "EMP-002",
+    "first_name": "Bob",
+    "last_name": "Martinez",
+    "email": "bob.martinez@example.com",
+    "department": "Customer Support",
+    "manager_id": "MGR-002",
+    "manager_email": "david.supportlead@example.com",
+    "hourly_rate": "28.50",
+    "is_exempt": false,
+    "schedule": {
+      "schedule_id": "SCHED-STD-M-F",
+      "name": "Standard 9-5",
+      "work_days": [0, 1, 2, 3, 4],
+      "start_time": "09:00",
+      "end_time": "17:30",
+      "expected_daily_hours": "8.0",
+      "unpaid_break_minutes": "30.0"
+    }
+  },
+  {
+    "employee_id": "EMP-003",
+    "first_name": "Charlie",
+    "last_name": "Patel",
+    "email": "charlie.patel@example.com",
+    "department": "Operations",
+    "manager_id": "MGR-001",
+    "manager_email": "sarah.lead@example.com",
+    "hourly_rate": "35.00",
+    "is_exempt": false,
+    "schedule": {
+      "schedule_id": "SCHED-STD-M-F",
+      "name": "Standard 9-5",
+      "work_days": [0, 1, 2, 3, 4],
+      "start_time": "09:00",
+      "end_time": "17:30",
+      "expected_daily_hours": "8.0",
+      "unpaid_break_minutes": "30.0"
+    }
+  }
+]

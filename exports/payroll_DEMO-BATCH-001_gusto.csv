@@ -1,0 +1,4 @@
+employee_id,first_name,last_name,regular_hours,overtime_hours,double_time_hours,holiday_hours,pto_hours,gross_total_hours,approval_token
+EMP-001,Alice,Chen,40.00,2.50,0.00,0.00,0.00,42.50,a5904c5448800c51
+EMP-002,Bob,Martinez,31.75,0.00,0.00,0.00,8.00,39.75,d2ff91dfec3d3e0f
+EMP-003,Charlie,Patel,40.00,4.00,1.00,0.00,0.00,45.00,8938cab735348352
